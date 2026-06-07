@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.ferramentas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(
+    16,
+    25px
+  );
+  gap: 1px;
+  justify-content: center;
+}
+
+.pixel {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.pixel:hover {
+  transform: scale(1.05);
+}
